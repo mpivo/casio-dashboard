@@ -2,7 +2,7 @@
 // Calendarios configurados via variables de entorno (ver .env.example)
 
 const TZ = 'Europe/Warsaw';
-const DIAS_ES = ['DOM','LUN','MAR','MIÉ','JUE','VIE','SÁB'];
+const DIAS_ES = ['NIE','PON','WTO','SRO','CZW','PIA','SOB'];
 
 // Calendarios ICS (podés agregar/quitar los que quieras)
 const ICS_CALENDARS = [
