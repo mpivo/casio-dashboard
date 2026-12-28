@@ -1,7 +1,7 @@
 // Vercel serverless function — eventos próximos 7 días
 // Calendarios configurados via variables de entorno (ver .env.example)
 
-const TZ = 'America/Argentina/Buenos_Aires';
+const TZ = 'Europe/Warsaw';
 const DIAS_ES = ['DOM','LUN','MAR','MIÉ','JUE','VIE','SÁB'];
 
 // Calendarios ICS (podés agregar/quitar los que quieras)
